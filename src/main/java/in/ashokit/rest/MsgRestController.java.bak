@@ -74,3 +74,12 @@ public class MsgRestController {
 		
 		
 }
+
+
+//############ here i am working task-101 (jrtp projrct)##################
+
+int a = 24;
+int b = 34;
+int c = a+b;
+System.out.println(c);
+
