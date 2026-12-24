@@ -13,7 +13,7 @@ public class MsgRestController {
 	  @PostMapping("/msg") 
 	  public ResponseEntity<String> saveMsg() {
 	  
-	  String responseBody = "msg  save successfully ok ";
+	  String responseBody = "msg  save successfully ho jayega";
 	  
 	  return new ResponseEntity<String>(responseBody,HttpStatus.CREATED);
 	  
