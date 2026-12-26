@@ -1,5 +1,3 @@
-my name is aman 
+hi i am doing java program
 
-this is belongs to mathura
-
-now he is doing  job
+this program is done
