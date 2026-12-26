@@ -1,10 +1,7 @@
-my name is aman chor 
+java 8v
 
 
-he is a small brother
+int a = 24;
 
-he is doing smoking and dancing
-
-and i am going there with new phone
 
 
